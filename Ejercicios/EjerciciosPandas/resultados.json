@@ -1,0 +1,32 @@
+[
+    {
+        "modelo":"Modelo_A",
+        "precision":0.854,
+        "estado":"activo",
+        "aprobado":false
+    },
+    {
+        "modelo":"Modelo_B",
+        "precision":0.923,
+        "estado":"activo",
+        "aprobado":true
+    },
+    {
+        "modelo":"Modelo_C",
+        "precision":0.764,
+        "estado":"evaluacion",
+        "aprobado":false
+    },
+    {
+        "modelo":"Modelo_D",
+        "precision":0.976,
+        "estado":"activo",
+        "aprobado":true
+    },
+    {
+        "modelo":"Modelo_E",
+        "precision":0.881,
+        "estado":"evaluacion",
+        "aprobado":false
+    }
+]
